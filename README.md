@@ -50,22 +50,4 @@
 - 每次 Release 均保留固件原始文件名，并附带对应的 `.config` 配置文件；`RAX3000M` 同时附带 `source-info.txt` 与 `sha256sums` 校验文件，下载后请先校验完整性。
 - 工作流使用缓存及“并行失败后单线程回退”机制保障编译稳定性；构建通过仅代表 CI 编译成功，不代表所有镜像均已过真机实测，刷机前请务必核对设备型号与闪存类型（如 eMMC / NAND）。
 
----
 
-## 🌟 点赞支持者列表 (Stargazers)
-
-> 感谢所有给本项目点 Star 的小伙伴！❤️  
-> **快速直达**：[👉 点击直接打开 GitHub 官方 Stargazers 列表](https://github.com/xkgg/OpenWrt_rax3000m/stargazers)  
-> *注：因 GitHub 官方改版限制，请确保在浏览器登录 GitHub 账号后再点击上方链接查看完整列表。*
-
-| 用户头像 | 用户名 | 主页链接 | 点赞日期 |
-| :---: | :--- | :--- | :---: |
-| <img src="https://avatars.githubusercontent.com/Kylinink?s=40" width="40" height="40" style="border-radius:50%"/> | **Kylinink** | [@Kylinink](https://github.com/Kylinink) | 2025-03-03 |
-| <img src="https://avatars.githubusercontent.com/youaokok?s=40" width="40" height="40" style="border-radius:50%"/> | **youaokok** | [@youaokok](https://github.com/youaokok) | 2025-07-15 |
-| <img src="https://avatars.githubusercontent.com/AiPaozao?s=40" width="40" height="40" style="border-radius:50%"/> | **AiPaozao** | [@AiPaozao](https://github.com/AiPaozao) | 2026-05-27 |
-| <img src="https://avatars.githubusercontent.com/xkgg?s=40" width="40" height="40" style="border-radius:50%"/> | **xkgg** | [@xkgg](https://github.com/xkgg) | 2026-10-01 |
-| <img src="https://avatars.githubusercontent.com/wii-me?s=40" width="40" height="40" style="border-radius:50%"/> | **wii-me** | [@wii-me](https://github.com/wii-me) | 2026-10-26 |
-| <img src="https://avatars.githubusercontent.com/Gang945?s=40" width="40" height="40" style="border-radius:50%"/> | **Gang945** | [@Gang945](https://github.com/Gang945) | 2026-11-19 |
-| <img src="https://avatars.githubusercontent.com/cschengliang?s=40" width="40" height="40" style="border-radius:50%"/> | **cschengliang** | [@cschengliang](https://github.com/cschengliang) | 2026-11-20 |
-| <img src="https://avatars.githubusercontent.com/ymfsing?s=40" width="40" height="40" style="border-radius:50%"/> | **ymfsing** | [@ymfsing](https://github.com/ymfsing) | 2026-11-30 |
-| <img src="https://avatars.githubusercontent.com/AOSP-sm8150?s=40" width="40" height="40" style="border-radius:50%"/> | **AOSP-sm8150** | [@AOSP-sm8150](https://github.com/AOSP-sm8150) | 2026-12-01 |
